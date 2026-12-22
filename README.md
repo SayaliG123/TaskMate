@@ -172,15 +172,26 @@ Both successful operations and invalid inputs were tested using PowerShell API r
 
 ## 11. AI Tool Usage – CodeZero
 
-CodeZero AI IDE was used as a development assistant during the project.
+CodeZero AI IDE was used as a development assistant during the development of TaskMate.
 
-It helped with backend development activities, including:
+It helped with the following activities:
 
-1. Implementing CRUD API routes for task management.
-2. Implementing validation rules for Academic and Extracurricular tasks.
-3. Improving backend error handling and validation responses.
+**1. Backend Development**
+- Implementing CRUD API routes for task management.
+- Implementing validation rules for Academic and Extracurricular tasks.
+- Improving backend error handling and validation responses.
 
-The generated code was reviewed, tested, and verified independently through API requests and frontend operations.
+**2. Git and GitHub Version Control**
+- Visualizing Git branches and commit history using the Graph view.
+- Viewing local and remote branches.
+- Monitoring modified and untracked project files.
+- Assisting with Git operations such as staging, committing, and pushing changes to GitHub.
+
+**CodeZero Git Branch Visualization**
+
+![CodeZero Git Branch Visualization](Screenshots/codezero-git-branches.png)
+
+The generated code and suggested changes were reviewed, tested, and verified independently through API requests and frontend operations.
 
 ## 12. Future Enhancements
 
@@ -202,3 +213,9 @@ https://github.com/SayaliG123/TaskMate
 ### TaskMate Home Page
 
 ![TaskMate Home Page](Screenshots/taskmate-home.png)
+
+## 15. Project Architecture
+
+The following diagram shows how the frontend, backend, and database interact in TaskMate.
+
+![TaskMate Architecture](Screenshots/taskmate-architecture.png)
