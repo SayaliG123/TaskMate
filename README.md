@@ -1,5 +1,8 @@
 # TaskMate – Student Task Manager
 
+## Live Demo
+
+**Live Website:** [TaskMate](https://task-mate-green-chi.vercel.app/)
 ## 1. Project Overview
 
 TaskMate is a Student Task Manager developed using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
